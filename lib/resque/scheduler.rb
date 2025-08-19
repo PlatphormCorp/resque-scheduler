@@ -1,5 +1,7 @@
 # vim:fileencoding=utf-8
 
+# redis/errors depends on RedisClient::NoScriptError
+require 'redis-client'
 require 'redis/errors'
 require 'rufus/scheduler'
 require_relative 'scheduler/configuration'
